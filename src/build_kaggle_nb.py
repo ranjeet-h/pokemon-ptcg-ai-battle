@@ -28,7 +28,7 @@ def cell(kind: str, source: str) -> dict:
 def sources() -> list[Path]:
     """Every file of code in the repository, so that nothing is public on GitHub only."""
     patterns = ("bots/*.py", "src/*.py", "scripts/*.py", "scripts/*.sh", "submission/*.py", "tests/*.py",
-                "configs/*.json", "docs/LEARN.ipynb", "Makefile", "pyproject.toml", "LICENSE")
+                "configs/*.json", "docs/LEARN.ipynb", "Makefile", "pyproject.toml", "LICENSE", "NOTICE")
     return [f for pattern in patterns for f in sorted(ROOT.glob(pattern))]
 
 
