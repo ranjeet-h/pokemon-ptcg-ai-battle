@@ -1,0 +1,245 @@
+{
+ "decks": "ref,e2_r1,e3_r1,e6_r1",
+ "history": [
+  {
+   "generation": 0,
+   "mean_weights_score": 0.6448,
+   "best": 0.649,
+   "errors": 0
+  },
+  {
+   "generation": 1,
+   "mean_weights_score": 0.7,
+   "best": 0.6937,
+   "errors": 0
+  },
+  {
+   "generation": 2,
+   "mean_weights_score": 0.7104,
+   "best": 0.7125,
+   "errors": 0
+  },
+  {
+   "generation": 3,
+   "mean_weights_score": 0.6958,
+   "best": 0.6896,
+   "errors": 0
+  },
+  {
+   "generation": 4,
+   "mean_weights_score": 0.7167,
+   "best": 0.675,
+   "errors": 0
+  },
+  {
+   "generation": 5,
+   "mean_weights_score": 0.6833,
+   "best": 0.725,
+   "errors": 0
+  },
+  {
+   "generation": 6,
+   "mean_weights_score": 0.6583,
+   "best": 0.7615,
+   "errors": 0
+  },
+  {
+   "generation": 7,
+   "mean_weights_score": 0.6958,
+   "best": 0.7281,
+   "errors": 0
+  },
+  {
+   "generation": 8,
+   "mean_weights_score": 0.7604,
+   "best": 0.7562,
+   "errors": 0
+  },
+  {
+   "generation": 9,
+   "mean_weights_score": 0.7375,
+   "best": 0.7375,
+   "errors": 0
+  },
+  {
+   "generation": 10,
+   "mean_weights_score": 0.6198,
+   "best": 0.6979,
+   "errors": 0
+  },
+  {
+   "generation": 11,
+   "mean_weights_score": 0.6292,
+   "best": 0.675,
+   "errors": 0
+  },
+  {
+   "generation": 12,
+   "mean_weights_score": 0.6469,
+   "best": 0.6937,
+   "errors": 0
+  },
+  {
+   "generation": 13,
+   "mean_weights_score": 0.6719,
+   "best": 0.6969,
+   "errors": 0
+  },
+  {
+   "generation": 14,
+   "mean_weights_score": 0.6937,
+   "best": 0.6833,
+   "errors": 0
+  },
+  {
+   "generation": 15,
+   "mean_weights_score": 0.6552,
+   "best": 0.7021,
+   "errors": 0
+  },
+  {
+   "generation": 16,
+   "mean_weights_score": 0.599,
+   "best": 0.7125,
+   "errors": 0
+  },
+  {
+   "generation": 17,
+   "mean_weights_score": 0.6625,
+   "best": 0.699,
+   "errors": 0
+  },
+  {
+   "generation": 18,
+   "mean_weights_score": 0.7208,
+   "best": 0.6958,
+   "errors": 0
+  },
+  {
+   "generation": 19,
+   "mean_weights_score": 0.65,
+   "best": 0.6927,
+   "errors": 0
+  },
+  {
+   "generation": 20,
+   "mean_weights_score": 0.6396,
+   "best": 0.6927,
+   "errors": 0
+  },
+  {
+   "generation": 21,
+   "mean_weights_score": 0.651,
+   "best": 0.7021,
+   "errors": 0
+  },
+  {
+   "generation": 22,
+   "mean_weights_score": 0.6667,
+   "best": 0.7,
+   "errors": 0
+  },
+  {
+   "generation": 23,
+   "mean_weights_score": 0.6479,
+   "best": 0.6958,
+   "errors": 0
+  },
+  {
+   "generation": 24,
+   "mean_weights_score": 0.6677,
+   "best": 0.7125,
+   "errors": 0
+  },
+  {
+   "generation": 25,
+   "mean_weights_score": 0.676,
+   "best": 0.7208,
+   "errors": 0
+  },
+  {
+   "generation": 26,
+   "mean_weights_score": 0.6438,
+   "best": 0.6917,
+   "errors": 0
+  },
+  {
+   "generation": 27,
+   "mean_weights_score": 0.6333,
+   "best": 0.7156,
+   "errors": 0
+  },
+  {
+   "generation": 28,
+   "mean_weights_score": 0.7229,
+   "best": 0.7104,
+   "errors": 0
+  },
+  {
+   "generation": 29,
+   "mean_weights_score": 0.6854,
+   "best": 0.7094,
+   "errors": 0
+  },
+  {
+   "generation": 30,
+   "mean_weights_score": 0.6594,
+   "best": 0.6937,
+   "errors": 0
+  },
+  {
+   "generation": 31,
+   "mean_weights_score": 0.6562,
+   "best": 0.7125,
+   "errors": 0
+  },
+  {
+   "generation": 32,
+   "mean_weights_score": 0.6656,
+   "best": 0.7083,
+   "errors": 0
+  },
+  {
+   "generation": 33,
+   "mean_weights_score": 0.6417,
+   "best": 0.7042,
+   "errors": 0
+  },
+  {
+   "generation": 34,
+   "mean_weights_score": 0.6802,
+   "best": 0.7104,
+   "errors": 0
+  },
+  {
+   "generation": 35,
+   "mean_weights_score": 0.6385,
+   "best": 0.7042,
+   "errors": 0
+  },
+  {
+   "generation": 36,
+   "mean_weights_score": 0.6823,
+   "best": 0.7083,
+   "errors": 0
+  },
+  {
+   "generation": 37,
+   "mean_weights_score": 0.6667,
+   "best": 0.7063,
+   "errors": 0
+  },
+  {
+   "generation": 38,
+   "mean_weights_score": 0.6875,
+   "best": 0.7396,
+   "errors": 0
+  },
+  {
+   "generation": 39,
+   "mean_weights_score": 0.6531,
+   "best": 0.7073,
+   "errors": 0
+  }
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "a": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16",
+ "b": "heuristic:weights=models/weights.json",
+ "decks": {
+  "h4": {
+   "games": 400,
+   "wins": 298,
+   "losses": 102,
+   "draws": 0,
+   "win_rate": 0.745,
+   "ci95": [
+    0.7001,
+    0.7852
+   ],
+   "p_value": 1.125856462275334e-22,
+   "win_rate_going_first": 0.745,
+   "win_rate_going_second": 0.745,
+   "mean_turns": 16.02,
+   "mean_prizes_taken": [
+    4.73,
+    3.35
+   ],
+   "end_reasons_when_a_loses": {
+    "1": 77,
+    "3": 25
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    20.4641,
+    0.0028
+   ],
+   "slowest_decision": [
+    2.076,
+    0.001
+   ],
+   "search_a": {
+    "searched": 13673,
+    "failed": 0,
+    "changed": 2984,
+    "ATTACH->PLAY": 167,
+    "PLAY->END": 277,
+    "PLAY->PLAY": 489,
+    "ATTACH->ATTACH": 661,
+    "ATTACK->END": 40,
+    "PLAY->RETREAT": 105,
+    "PLAY->ABILITY": 213,
+    "PLAY->ATTACK": 308,
+    "CARD->CARD": 282,
+    "PLAY->ATTACH": 85,
+    "ATTACH->ATTACK": 92,
+    "ATTACK->ABILITY": 59,
+    "ATTACH->RETREAT": 3,
+    "END->ABILITY": 58,
+    "ATTACK->ATTACK": 33,
+    "RETREAT->PLAY": 37,
+    "RETREAT->ABILITY": 5,
+    "ATTACK->RETREAT": 24,
+    "END->RETREAT": 22,
+    "ATTACH->END": 8,
+    "ATTACH->ABILITY": 2,
+    "RETREAT->END": 6,
+    "RETREAT->ATTACK": 6,
+    "ATTACK->ATTACH": 1,
+    "RETREAT->ATTACH": 1
+   },
+   "breakdown": {
+    "wins": {
+     "games": 298,
+     "how_it_ended": {
+      "opponent took all prizes": 0.735,
+      "no Pokemon left in play": 0.265
+     },
+     "median_turns": 17,
+     "short_games": 0.057,
+     "a_went_first": 0.5,
+     "mean_prizes_taken_a": 5.4,
+     "mean_prizes_taken_b": 2.62
+    },
+    "losses": {
+     "games": 102,
+     "how_it_ended": {
+      "opponent took all prizes": 0.755,
+      "no Pokemon left in play": 0.245
+     },
+     "median_turns": 16,
+     "short_games": 0.078,
+     "a_went_first": 0.5,
+     "mean_prizes_taken_a": 2.76,
+     "mean_prizes_taken_b": 5.49
+    }
+   }
+  },
+  "h5": {
+   "games": 400,
+   "wins": 283,
+   "losses": 117,
+   "draws": 0,
+   "win_rate": 0.7075,
+   "ci95": [
+    0.6611,
+    0.7499
+   ],
+   "p_value": 1.0411139489780573e-16,
+   "win_rate_going_first": 0.73,
+   "win_rate_going_second": 0.685,
+   "mean_turns": 19.89,
+   "mean_prizes_taken": [
+    4.58,
+    3.43
+   ],
+   "end_reasons_when_a_loses": {
+    "1": 112,
+    "3": 5
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    30.1883,
+    0.0033
+   ],
+   "slowest_decision": [
+    2.596,
+    0.001
+   ],
+   "search_a": {
+    "searched": 14502,
+    "failed": 0,
+    "changed": 5034,
+    "PLAY->PLAY": 917,
+    "END->ABILITY": 121,
+    "PLAY->END": 553,
+    "ATTACH->PLAY": 368,
+    "ATTACH->ATTACH": 912,
+    "CARD->CARD": 600,
+    "PLAY->RETREAT": 129,
+    "PLAY->DISCARD": 97,
+    "PLAY->ATTACK": 402,
+    "ATTACK->END": 111,
+    "RETREAT->PLAY": 104,
+    "RETREAT->END": 27,
+    "RETREAT->ATTACK": 22,
+    "ATTACH->ATTACK": 114,
+    "PLAY->ABILITY": 203,
+    "ATTACK->RETREAT": 58,
+    "PLAY->ATTACH": 16,
+    "ATTACK->ABILITY": 44,
+    "DISCARD->END": 53,
+    "ATTACH->END": 32,
+    "END->RETREAT": 20,
+    "ATTACH->DISCARD": 21,
+    "DISCARD->ATTACK": 27,
+    "DISCARD->ABILITY": 19,
+    "DISCARD->DISCARD": 3,
+    "ATTACH->ABILITY": 13,
+    "ATTACK->ATTACK": 9,
+    "RETREAT->ABILITY": 9,
+    "ATTACH->RETREAT": 13,
+    "DISCARD->RETREAT": 8,
+    "RETREAT->DISCARD": 6,
+    "DISCARD->ATTACH": 1,
+    "ATTACK->ATTACH": 1,
+    "RETREAT->ATTACH": 1
+   },
+   "breakdown": {
+    "wins": {
+     "games": 283,
+     "how_it_ended": {
+      "opponent took all prizes": 0.979,
+      "no Pokemon left in play": 0.018,
+      "ran out of cards to draw": 0.004
+     },
+     "median_turns": 19,
+     "short_games": 0.007,
+     "a_went_first": 0.516,
+     "mean_prizes_taken_a": 5.92,
+     "mean_prizes_taken_b": 2.4
+    },
+    "losses": {
+     "games": 117,
+     "how_it_ended": {
+      "opponent took all prizes": 0.957,
+      "no Pokemon left in play": 0.043
+     },
+     "median_turns": 20,
+     "short_games": 0.017,
+     "a_went_first": 0.462,
+     "mean_prizes_taken_a": 1.35,
+     "mean_prizes_taken_b": 5.91
+    }
+   }
+  },
+  "h7": {
+   "games": 400,
+   "wins": 215,
+   "losses": 185,
+   "draws": 0,
+   "win_rate": 0.5375,
+   "ci95": [
+    0.4885,
+    0.5858
+   ],
+   "p_value": 0.13361440253771642,
+   "win_rate_going_first": 0.495,
+   "win_rate_going_second": 0.58,
+   "mean_turns": 10.78,
+   "mean_prizes_taken": [
+    2.79,
+    2.84
+   ],
+   "end_reasons_when_a_loses": {
+    "1": 65,
+    "3": 120
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    5.4347,
+    0.0013
+   ],
+   "slowest_decision": [
+    1.342,
+    0.0
+   ],
+   "search_a": {
+    "searched": 6399,
+    "failed": 0,
+    "changed": 1627,
+    "PLAY->END": 223,
+    "ATTACH->ATTACH": 336,
+    "EVOLVE->END": 1,
+    "PLAY->EVOLVE": 8,
+    "PLAY->PLAY": 215,
+    "ATTACH->PLAY": 168,
+    "PLAY->ABILITY": 43,
+    "PLAY->ATTACK": 195,
+    "CARD->CARD": 42,
+    "ATTACK->RETREAT": 26,
+    "ATTACK->ABILITY": 78,
+    "EVOLVE->PLAY": 2,
+    "ATTACH->ATTACK": 70,
+    "ATTACK->END": 42,
+    "EVOLVE->ATTACK": 3,
+    "END->RETREAT": 3,
+    "ATTACH->END": 23,
+    "END->ABILITY": 35,
+    "PLAY->RETREAT": 31,
+    "EVOLVE->EVOLVE": 1,
+    "PLAY->ATTACH": 43,
+    "RETREAT->PLAY": 1,
+    "ATTACK->ATTACK": 10,
+    "ATTACH->ABILITY": 20,
+    "ATTACH->EVOLVE": 2,
+    "RETREAT->ABILITY": 1,
+    "EVOLVE->ABILITY": 2,
+    "ATTACH->RETREAT": 3
+   },
+   "breakdown": {
+    "wins": {
+     "games": 215,
+     "how_it_ended": {
+      "no Pokemon left in play": 0.553,
+      "opponent took all prizes": 0.447
+     },
+     "median_turns": 11,
+     "short_games": 0.228,
+     "a_went_first": 0.46,
+     "mean_prizes_taken_a": 4.37,
+     "mean_prizes_taken_b": 1.75
+    },
+    "losses": {
+     "games": 185,
+     "how_it_ended": {
+      "no Pokemon left in play": 0.649,
+      "opponent took all prizes": 0.351
+     },
+     "median_turns": 10,
+     "short_games": 0.265,
+     "a_went_first": 0.546,
+     "mean_prizes_taken_a": 0.97,
+     "mean_prizes_taken_b": 4.11
+    }
+   }
+  }
+ },
+ "all": {
+  "games": 1200,
+  "wins": 796,
+  "losses": 404,
+  "draws": 0,
+  "win_rate": 0.6633,
+  "ci95": [
+   0.6361,
+   0.6895
+  ],
+  "p_value": 1.092669629302305e-29,
+  "win_rate_going_first": 0.6567,
+  "win_rate_going_second": 0.67,
+  "mean_turns": 15.56,
+  "mean_prizes_taken": [
+   4.04,
+   3.21
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 254,
+   "3": 150
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   18.6957,
+   0.0024
+  ],
+  "slowest_decision": [
+   2.596,
+   0.001
+  ],
+  "search_a": {
+   "searched": 34574,
+   "failed": 0,
+   "changed": 9645,
+   "ATTACH->PLAY": 703,
+   "PLAY->END": 1053,
+   "PLAY->PLAY": 1621,
+   "ATTACH->ATTACH": 1909,
+   "ATTACK->END": 193,
+   "PLAY->RETREAT": 265,
+   "PLAY->ABILITY": 459,
+   "PLAY->ATTACK": 905,
+   "CARD->CARD": 924,
+   "PLAY->ATTACH": 144,
+   "ATTACH->ATTACK": 276,
+   "ATTACK->ABILITY": 181,
+   "ATTACH->RETREAT": 19,
+   "END->ABILITY": 214,
+   "ATTACK->ATTACK": 52,
+   "RETREAT->PLAY": 142,
+   "RETREAT->ABILITY": 15,
+   "ATTACK->RETREAT": 108,
+   "END->RETREAT": 45,
+   "ATTACH->END": 63,
+   "ATTACH->ABILITY": 35,
+   "RETREAT->END": 33,
+   "RETREAT->ATTACK": 28,
+   "ATTACK->ATTACH": 2,
+   "RETREAT->ATTACH": 2,
+   "PLAY->DISCARD": 97,
+   "DISCARD->END": 53,
+   "ATTACH->DISCARD": 21,
+   "DISCARD->ATTACK": 27,
+   "DISCARD->ABILITY": 19,
+   "DISCARD->DISCARD": 3,
+   "DISCARD->RETREAT": 8,
+   "RETREAT->DISCARD": 6,
+   "DISCARD->ATTACH": 1,
+   "EVOLVE->END": 1,
+   "PLAY->EVOLVE": 8,
+   "EVOLVE->PLAY": 2,
+   "EVOLVE->ATTACK": 3,
+   "EVOLVE->EVOLVE": 1,
+   "ATTACH->EVOLVE": 2,
+   "EVOLVE->ABILITY": 2
+  },
+  "breakdown": {
+   "wins": {
+    "games": 796,
+    "how_it_ended": {
+     "opponent took all prizes": 0.744,
+     "no Pokemon left in play": 0.255,
+     "ran out of cards to draw": 0.001
+    },
+    "median_turns": 17,
+    "short_games": 0.085,
+    "a_went_first": 0.495,
+    "mean_prizes_taken_a": 5.31,
+    "mean_prizes_taken_b": 2.31
+   },
+   "losses": {
+    "games": 404,
+    "how_it_ended": {
+     "opponent took all prizes": 0.629,
+     "no Pokemon left in play": 0.371
+    },
+    "median_turns": 14,
+    "short_games": 0.146,
+    "a_went_first": 0.51,
+    "mean_prizes_taken_a": 1.53,
+    "mean_prizes_taken_b": 4.98
+   }
+  }
+ }
+}

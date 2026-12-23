@@ -1,0 +1,674 @@
+{
+ "config": {
+  "versions": [
+   {
+    "name": "v0 random",
+    "spec": "random"
+   },
+   {
+    "name": "v1 rules",
+    "spec": "rules"
+   },
+   {
+    "name": "v2 heuristic",
+    "spec": "heuristic"
+   },
+   {
+    "name": "v3 search",
+    "spec": "search:prior=decks/ref.csv"
+   },
+   {
+    "name": "v4 tuned",
+    "spec": "heuristic:weights=models/weights.json"
+   },
+   {
+    "name": "v5 search+tuned",
+    "spec": "search:weights=models/weights.json,prior=decks/ref.csv"
+   },
+   {
+    "name": "v6 learned value",
+    "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=16"
+   },
+   {
+    "name": "v7 play to end",
+    "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16"
+   }
+  ],
+  "decks": [
+   "ref",
+   "e2_r1",
+   "e3_r1",
+   "e6_r1"
+  ],
+  "games": 800,
+  "seed": 404,
+  "against": "previous"
+ },
+ "games_per_pairing": 800,
+ "results": [
+  {
+   "a": "v1 rules",
+   "b": "v0 random",
+   "per_deck": {
+    "ref": 0.94,
+    "e2_r1": 0.875,
+    "e3_r1": 0.82,
+    "e6_r1": 0.915
+   },
+   "games": 800,
+   "wins": 710,
+   "losses": 90,
+   "draws": 0,
+   "win_rate": 0.8875,
+   "ci95": [
+    0.8637,
+    0.9076
+   ],
+   "p_value": 1.6632016400489643e-106,
+   "win_rate_going_first": 0.8961,
+   "win_rate_going_second": 0.8638,
+   "mean_turns": 27.09,
+   "mean_prizes_taken": [
+    3.94,
+    0.57
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 13,
+    "2": 55,
+    "1": 22
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    0.0006,
+    0.0007
+   ],
+   "slowest_decision": [
+    0.0,
+    0.0
+   ],
+   "significant_after_holm": true
+  },
+  {
+   "a": "v2 heuristic",
+   "b": "v1 rules",
+   "per_deck": {
+    "ref": 0.5,
+    "e2_r1": 0.985,
+    "e3_r1": 0.9175,
+    "e6_r1": 0.905
+   },
+   "games": 800,
+   "wins": 661,
+   "losses": 138,
+   "draws": 1,
+   "win_rate": 0.8269,
+   "ci95": [
+    0.7991,
+    0.8515
+   ],
+   "p_value": 2.447021234054791e-76,
+   "win_rate_going_first": 0.8712,
+   "win_rate_going_second": 0.7825,
+   "mean_turns": 17.27,
+   "mean_prizes_taken": [
+    4.58,
+    0.97
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 96,
+    "1": 41,
+    "2": 1
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    0.0028,
+    0.0004
+   ],
+   "slowest_decision": [
+    0.001,
+    0.0
+   ],
+   "significant_after_holm": true
+  },
+  {
+   "a": "v3 search",
+   "b": "v2 heuristic",
+   "per_deck": {
+    "ref": 0.62,
+    "e2_r1": 0.81,
+    "e3_r1": 0.595,
+    "e6_r1": 0.615
+   },
+   "games": 800,
+   "wins": 528,
+   "losses": 272,
+   "draws": 0,
+   "win_rate": 0.66,
+   "ci95": [
+    0.6265,
+    0.692
+   ],
+   "p_value": 1.4170803476684049e-19,
+   "win_rate_going_first": 0.725,
+   "win_rate_going_second": 0.595,
+   "mean_turns": 18.96,
+   "mean_prizes_taken": [
+    3.93,
+    2.54
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 69,
+    "1": 203
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    1.4791,
+    0.0029
+   ],
+   "slowest_decision": [
+    0.176,
+    0.001
+   ],
+   "search_a": {
+    "searched": 23995,
+    "failed": 0,
+    "changed": 5317,
+    "PLAY->ATTACH": 61,
+    "PLAY->ATTACK": 352,
+    "ATTACH->PLAY": 269,
+    "ATTACH->ATTACH": 1121,
+    "PLAY->PLAY": 871,
+    "ATTACK->ATTACK": 46,
+    "EVOLVE->EVOLVE": 30,
+    "PLAY->END": 503,
+    "ATTACK->END": 155,
+    "ATTACK->RETREAT": 129,
+    "ATTACH->ATTACK": 353,
+    "EVOLVE->PLAY": 34,
+    "CARD->CARD": 352,
+    "EVOLVE->END": 5,
+    "EVOLVE->ATTACK": 9,
+    "ATTACH->END": 38,
+    "ATTACH->EVOLVE": 8,
+    "PLAY->RETREAT": 166,
+    "EVOLVE->ATTACH": 6,
+    "END->DISCARD": 34,
+    "ABILITY->DISCARD": 5,
+    "ABILITY->ATTACK": 84,
+    "ABILITY->PLAY": 148,
+    "PLAY->ABILITY": 189,
+    "PLAY->DISCARD": 135,
+    "RETREAT->END": 51,
+    "ATTACK->PLAY": 2,
+    "ATTACK->DISCARD": 84,
+    "RETREAT->ATTACK": 5,
+    "ABILITY->RETREAT": 52,
+    "RETREAT->DISCARD": 3,
+    "ATTACH->RETREAT": 7,
+    "ATTACH->DISCARD": 1,
+    "END->RETREAT": 6,
+    "ATTACH->ABILITY": 2,
+    "PLAY->EVOLVE": 1
+   },
+   "significant_after_holm": true
+  },
+  {
+   "a": "v4 tuned",
+   "b": "v3 search",
+   "per_deck": {
+    "ref": 0.44,
+    "e2_r1": 0.52,
+    "e3_r1": 0.5475,
+    "e6_r1": 0.585
+   },
+   "games": 800,
+   "wins": 418,
+   "losses": 381,
+   "draws": 1,
+   "win_rate": 0.5231,
+   "ci95": [
+    0.4885,
+    0.5575
+   ],
+   "p_value": 0.19082326968597846,
+   "win_rate_going_first": 0.6125,
+   "win_rate_going_second": 0.4338,
+   "mean_turns": 16.89,
+   "mean_prizes_taken": [
+    3.48,
+    2.99
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 151,
+    "1": 227,
+    "2": 3
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    0.0025,
+    1.2767
+   ],
+   "slowest_decision": [
+    0.001,
+    0.15
+   ],
+   "search_b": {
+    "searched": 21997,
+    "failed": 0,
+    "changed": 4461,
+    "ATTACH->PLAY": 283,
+    "PLAY->ATTACK": 284,
+    "ATTACH->ATTACH": 1038,
+    "PLAY->END": 245,
+    "EVOLVE->PLAY": 27,
+    "PLAY->ATTACH": 65,
+    "ATTACK->ATTACK": 45,
+    "PLAY->PLAY": 829,
+    "EVOLVE->EVOLVE": 22,
+    "ATTACH->ATTACK": 199,
+    "ATTACK->END": 85,
+    "ATTACK->RETREAT": 79,
+    "CARD->CARD": 328,
+    "EVOLVE->ATTACH": 2,
+    "ATTACH->EVOLVE": 12,
+    "EVOLVE->ATTACK": 4,
+    "EVOLVE->END": 6,
+    "PLAY->RETREAT": 95,
+    "ATTACH->END": 22,
+    "PLAY->ABILITY": 249,
+    "ABILITY->ATTACK": 75,
+    "ABILITY->RETREAT": 45,
+    "RETREAT->ATTACK": 10,
+    "PLAY->DISCARD": 115,
+    "ABILITY->PLAY": 156,
+    "ATTACK->DISCARD": 47,
+    "ATTACH->RETREAT": 10,
+    "END->DISCARD": 40,
+    "ATTACH->DISCARD": 7,
+    "ABILITY->ATTACH": 1,
+    "RETREAT->PLAY": 1,
+    "RETREAT->END": 10,
+    "END->RETREAT": 10,
+    "ATTACH->ABILITY": 11,
+    "RETREAT->DISCARD": 2,
+    "ABILITY->DISCARD": 1,
+    "PLAY->EVOLVE": 1
+   },
+   "significant_after_holm": false
+  },
+  {
+   "a": "v5 search+tuned",
+   "b": "v4 tuned",
+   "per_deck": {
+    "ref": 0.61,
+    "e2_r1": 0.5,
+    "e3_r1": 0.4975,
+    "e6_r1": 0.41
+   },
+   "games": 800,
+   "wins": 403,
+   "losses": 396,
+   "draws": 1,
+   "win_rate": 0.5044,
+   "ci95": [
+    0.4698,
+    0.5389
+   ],
+   "p_value": 0.8045310621831228,
+   "win_rate_going_first": 0.5913,
+   "win_rate_going_second": 0.4175,
+   "mean_turns": 17.15,
+   "mean_prizes_taken": [
+    3.0,
+    3.25
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 90,
+    "1": 305,
+    "2": 1
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    1.4316,
+    0.0025
+   ],
+   "slowest_decision": [
+    0.195,
+    0.001
+   ],
+   "search_a": {
+    "searched": 23460,
+    "failed": 0,
+    "changed": 6005,
+    "ATTACH->ATTACH": 1176,
+    "PLAY->END": 581,
+    "ATTACK->END": 96,
+    "PLAY->RETREAT": 239,
+    "PLAY->PLAY": 740,
+    "PLAY->ATTACK": 465,
+    "ATTACK->RETREAT": 95,
+    "ATTACH->ATTACK": 181,
+    "ATTACH->PLAY": 325,
+    "CARD->CARD": 380,
+    "EVOLVE->PLAY": 16,
+    "ATTACH->EVOLVE": 10,
+    "PLAY->EVOLVE": 13,
+    "EVOLVE->EVOLVE": 14,
+    "ATTACK->ATTACK": 59,
+    "ATTACH->END": 32,
+    "ATTACH->RETREAT": 15,
+    "PLAY->ATTACH": 54,
+    "EVOLVE->ATTACK": 2,
+    "EVOLVE->END": 11,
+    "EVOLVE->ATTACH": 4,
+    "PLAY->ABILITY": 576,
+    "ATTACK->ABILITY": 116,
+    "DISCARD->ATTACK": 170,
+    "DISCARD->END": 103,
+    "ATTACH->DISCARD": 13,
+    "END->ABILITY": 186,
+    "ATTACH->ABILITY": 43,
+    "RETREAT->PLAY": 26,
+    "DISCARD->RETREAT": 23,
+    "DISCARD->ABILITY": 58,
+    "PLAY->DISCARD": 105,
+    "RETREAT->ABILITY": 13,
+    "RETREAT->ATTACH": 6,
+    "RETREAT->END": 30,
+    "RETREAT->ATTACK": 4,
+    "END->RETREAT": 7,
+    "RETREAT->DISCARD": 1,
+    "DISCARD->DISCARD": 3,
+    "EVOLVE->RETREAT": 5,
+    "EVOLVE->ABILITY": 8,
+    "RETREAT->EVOLVE": 1
+   },
+   "significant_after_holm": false
+  },
+  {
+   "a": "v6 learned value",
+   "b": "v5 search+tuned",
+   "per_deck": {
+    "ref": 0.47,
+    "e2_r1": 0.61,
+    "e3_r1": 0.6175,
+    "e6_r1": 0.585
+   },
+   "games": 800,
+   "wins": 456,
+   "losses": 343,
+   "draws": 1,
+   "win_rate": 0.5706,
+   "ci95": [
+    0.5361,
+    0.6045
+   ],
+   "p_value": 6.46524012978227e-05,
+   "win_rate_going_first": 0.6325,
+   "win_rate_going_second": 0.5088,
+   "mean_turns": 21.71,
+   "mean_prizes_taken": [
+    3.47,
+    2.89
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 100,
+    "1": 221,
+    "2": 22
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    4.7735,
+    1.8043
+   ],
+   "slowest_decision": [
+    0.708,
+    0.227
+   ],
+   "search_a": {
+    "searched": 26872,
+    "failed": 0,
+    "changed": 6459,
+    "PLAY->ATTACK": 836,
+    "ATTACH->ATTACH": 971,
+    "PLAY->END": 1246,
+    "ATTACH->PLAY": 220,
+    "EVOLVE->PLAY": 18,
+    "CARD->CARD": 342,
+    "PLAY->PLAY": 731,
+    "ATTACH->ATTACK": 245,
+    "ATTACH->END": 102,
+    "ATTACK->END": 237,
+    "ATTACK->ATTACK": 80,
+    "EVOLVE->EVOLVE": 9,
+    "ATTACK->RETREAT": 72,
+    "EVOLVE->END": 22,
+    "EVOLVE->ATTACH": 3,
+    "PLAY->ATTACH": 50,
+    "PLAY->RETREAT": 184,
+    "EVOLVE->ATTACK": 6,
+    "ATTACH->EVOLVE": 5,
+    "EVOLVE->RETREAT": 2,
+    "RETREAT->ATTACK": 25,
+    "END->ABILITY": 155,
+    "DISCARD->ATTACK": 42,
+    "PLAY->ABILITY": 474,
+    "PLAY->DISCARD": 60,
+    "ATTACK->ABILITY": 139,
+    "ATTACH->RETREAT": 12,
+    "DISCARD->ABILITY": 43,
+    "RETREAT->ATTACH": 7,
+    "RETREAT->END": 17,
+    "DISCARD->END": 24,
+    "ATTACH->ABILITY": 19,
+    "DISCARD->RETREAT": 10,
+    "RETREAT->PLAY": 17,
+    "END->ATTACH": 6,
+    "END->RETREAT": 5,
+    "RETREAT->ABILITY": 7,
+    "ATTACK->ATTACH": 1,
+    "ATTACH->DISCARD": 3,
+    "DISCARD->DISCARD": 4,
+    "PLAY->EVOLVE": 5,
+    "EVOLVE->ABILITY": 3
+   },
+   "search_b": {
+    "searched": 26919,
+    "failed": 0,
+    "changed": 7078,
+    "PLAY->PLAY": 799,
+    "EVOLVE->PLAY": 17,
+    "EVOLVE->EVOLVE": 13,
+    "PLAY->ATTACK": 519,
+    "ATTACH->ATTACH": 1448,
+    "ATTACK->ATTACK": 57,
+    "ATTACH->ATTACK": 226,
+    "ATTACH->PLAY": 328,
+    "ATTACK->END": 155,
+    "PLAY->ATTACH": 70,
+    "PLAY->END": 897,
+    "PLAY->RETREAT": 244,
+    "CARD->CARD": 458,
+    "ATTACH->END": 56,
+    "ATTACK->RETREAT": 104,
+    "EVOLVE->ATTACH": 1,
+    "PLAY->EVOLVE": 13,
+    "EVOLVE->ATTACK": 2,
+    "EVOLVE->RETREAT": 5,
+    "ATTACH->EVOLVE": 10,
+    "ATTACH->ABILITY": 31,
+    "PLAY->ABILITY": 495,
+    "ATTACK->ABILITY": 137,
+    "RETREAT->PLAY": 28,
+    "END->ABILITY": 242,
+    "RETREAT->END": 63,
+    "RETREAT->ATTACH": 9,
+    "RETREAT->ATTACK": 14,
+    "DISCARD->ATTACK": 210,
+    "ATTACH->DISCARD": 10,
+    "DISCARD->END": 128,
+    "DISCARD->ABILITY": 60,
+    "PLAY->DISCARD": 144,
+    "RETREAT->DISCARD": 4,
+    "ATTACH->RETREAT": 17,
+    "DISCARD->RETREAT": 37,
+    "END->RETREAT": 7,
+    "RETREAT->ABILITY": 9,
+    "END->ATTACH": 1,
+    "DISCARD->DISCARD": 1,
+    "EVOLVE->END": 7,
+    "EVOLVE->ABILITY": 2
+   },
+   "significant_after_holm": true
+  },
+  {
+   "a": "v7 play to end",
+   "b": "v6 learned value",
+   "per_deck": {
+    "ref": 0.525,
+    "e2_r1": 0.53,
+    "e3_r1": 0.495,
+    "e6_r1": 0.565
+   },
+   "games": 800,
+   "wins": 422,
+   "losses": 376,
+   "draws": 2,
+   "win_rate": 0.5288,
+   "ci95": [
+    0.4941,
+    0.5631
+   ],
+   "p_value": 0.10387615706308435,
+   "win_rate_going_first": 0.5837,
+   "win_rate_going_second": 0.4738,
+   "mean_turns": 23.05,
+   "mean_prizes_taken": [
+    3.5,
+    3.38
+   ],
+   "end_reasons_when_a_loses": {
+    "3": 122,
+    "1": 236,
+    "2": 18
+   },
+   "errors_a": 0,
+   "errors_b": 0,
+   "error_kinds": {},
+   "seconds_per_game": [
+    24.7576,
+    5.1704
+   ],
+   "slowest_decision": [
+    2.89,
+    0.6
+   ],
+   "search_a": {
+    "searched": 29200,
+    "failed": 0,
+    "changed": 9695,
+    "ATTACH->ATTACH": 2472,
+    "EVOLVE->ATTACK": 27,
+    "EVOLVE->EVOLVE": 40,
+    "EVOLVE->PLAY": 29,
+    "PLAY->ATTACK": 911,
+    "ATTACK->ATTACK": 69,
+    "PLAY->RETREAT": 127,
+    "EVOLVE->END": 32,
+    "PLAY->END": 984,
+    "PLAY->ATTACH": 174,
+    "ATTACH->ATTACK": 306,
+    "CARD->CARD": 449,
+    "PLAY->PLAY": 1575,
+    "ATTACK->END": 218,
+    "ATTACH->PLAY": 739,
+    "ATTACH->EVOLVE": 14,
+    "EVOLVE->ATTACH": 6,
+    "ATTACK->RETREAT": 59,
+    "PLAY->EVOLVE": 25,
+    "ATTACH->END": 114,
+    "END->ABILITY": 151,
+    "ATTACK->ABILITY": 106,
+    "DISCARD->ATTACK": 91,
+    "PLAY->DISCARD": 238,
+    "PLAY->ABILITY": 335,
+    "RETREAT->PLAY": 58,
+    "ATTACH->ABILITY": 23,
+    "DISCARD->ABILITY": 42,
+    "END->RETREAT": 11,
+    "ATTACH->RETREAT": 16,
+    "RETREAT->END": 30,
+    "DISCARD->END": 83,
+    "RETREAT->ATTACH": 9,
+    "END->ATTACH": 2,
+    "DISCARD->RETREAT": 13,
+    "ATTACH->DISCARD": 48,
+    "RETREAT->ATTACK": 32,
+    "RETREAT->ABILITY": 4,
+    "RETREAT->DISCARD": 6,
+    "DISCARD->DISCARD": 22,
+    "EVOLVE->RETREAT": 3,
+    "EVOLVE->ABILITY": 2
+   },
+   "search_b": {
+    "searched": 28442,
+    "failed": 0,
+    "changed": 8082,
+    "PLAY->ATTACK": 940,
+    "ATTACH->END": 116,
+    "ATTACH->ATTACH": 1270,
+    "ATTACH->PLAY": 267,
+    "ATTACH->ATTACK": 312,
+    "PLAY->END": 1753,
+    "PLAY->ATTACH": 57,
+    "ATTACK->END": 292,
+    "PLAY->PLAY": 839,
+    "ATTACK->RETREAT": 111,
+    "EVOLVE->END": 29,
+    "ATTACK->ATTACK": 78,
+    "PLAY->RETREAT": 249,
+    "CARD->CARD": 497,
+    "EVOLVE->PLAY": 19,
+    "EVOLVE->EVOLVE": 8,
+    "EVOLVE->ATTACK": 11,
+    "EVOLVE->ATTACH": 7,
+    "PLAY->EVOLVE": 9,
+    "ATTACH->RETREAT": 16,
+    "PLAY->ABILITY": 544,
+    "ATTACH->ABILITY": 18,
+    "END->ABILITY": 181,
+    "DISCARD->ABILITY": 32,
+    "ATTACK->ABILITY": 120,
+    "RETREAT->ATTACK": 51,
+    "RETREAT->PLAY": 27,
+    "RETREAT->ABILITY": 10,
+    "DISCARD->ATTACK": 31,
+    "END->ATTACH": 3,
+    "DISCARD->END": 34,
+    "RETREAT->END": 65,
+    "RETREAT->ATTACH": 10,
+    "PLAY->DISCARD": 40,
+    "DISCARD->RETREAT": 20,
+    "END->RETREAT": 5,
+    "ATTACH->DISCARD": 1,
+    "DISCARD->DISCARD": 3,
+    "ATTACH->EVOLVE": 1,
+    "EVOLVE->ABILITY": 2,
+    "EVOLVE->RETREAT": 4
+   },
+   "significant_after_holm": false
+  }
+ ]
+}

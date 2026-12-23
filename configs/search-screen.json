@@ -1,0 +1,36 @@
+{
+ "against": "heuristic:weights=models/weights.json",
+ "against_name": "tuned heuristic",
+ "decks": [
+  "e3_r1",
+  "e6_r1"
+ ],
+ "games": 400,
+ "seed": 11,
+ "rows": [
+  {
+   "label": "hand value, 6 samples",
+   "spec": "search:weights=models/weights.json"
+  },
+  {
+   "label": "learned value, 6 samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json"
+  },
+  {
+   "label": "learned value, 16 samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16"
+  },
+  {
+   "label": "learned, 16, margin 0.1",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16,margin=0.1"
+  },
+  {
+   "label": "learned, 16, margin 0",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16,margin=0"
+  },
+  {
+   "label": "play to the end, 16 samples",
+   "spec": "search:weights=models/weights.json,horizon=game,n_det=16"
+  }
+ ]
+}

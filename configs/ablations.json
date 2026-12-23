@@ -1,0 +1,45 @@
+{
+ "against": "heuristic:weights=models/weights.json",
+ "against_name": "tuned heuristic",
+ "decks": [
+  "h4",
+  "h5",
+  "h7"
+ ],
+ "games": 400,
+ "seed": 202,
+ "rows": [
+  {
+   "label": "final bot",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16"
+  },
+  {
+   "label": "exact opponent deck",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=16"
+  },
+  {
+   "label": "hand-set weights",
+   "spec": "search:value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16"
+  },
+  {
+   "label": "hand-set value",
+   "spec": "search:weights=models/weights.json,prior=decks/ref.csv,horizon=game,n_det=16"
+  },
+  {
+   "label": "stop after opponent's turn",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=16"
+  },
+  {
+   "label": "half the samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=8"
+  },
+  {
+   "label": "3 candidates",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16,n_cand=3"
+  },
+  {
+   "label": "no margin",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16,margin=0"
+  }
+ ]
+}

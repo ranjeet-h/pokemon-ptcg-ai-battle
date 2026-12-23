@@ -1,0 +1,36 @@
+{
+ "against": "heuristic:weights=models/weights.json",
+ "against_name": "tuned heuristic",
+ "decks": [
+  "e3_r1",
+  "e6_r1"
+ ],
+ "games": 400,
+ "seed": 12,
+ "rows": [
+  {
+   "label": "end, 8 samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=8"
+  },
+  {
+   "label": "end, 32 samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=32"
+  },
+  {
+   "label": "end, 64 samples",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=64,decision_seconds=10"
+  },
+  {
+   "label": "end, 32 samples, 8 candidates",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=32,n_cand=8"
+  },
+  {
+   "label": "end, 32 samples, margin 0.1",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,horizon=game,n_det=32,margin=0.1"
+  },
+  {
+   "label": "end, 16 samples, hand value",
+   "spec": "search:weights=models/weights.json,horizon=game,n_det=16"
+  }
+ ]
+}

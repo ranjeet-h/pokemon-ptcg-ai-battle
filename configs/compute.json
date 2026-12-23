@@ -1,0 +1,45 @@
+{
+ "against": "heuristic:weights=models/weights.json",
+ "against_name": "tuned heuristic",
+ "decks": [
+  "h4",
+  "h5",
+  "h7"
+ ],
+ "games": 400,
+ "seed": 303,
+ "rows": [
+  {
+   "label": "2 to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=2"
+  },
+  {
+   "label": "4 to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=4"
+  },
+  {
+   "label": "8 to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=8"
+  },
+  {
+   "label": "16 to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16"
+  },
+  {
+   "label": "32 to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=32"
+  },
+  {
+   "label": "2 one turn",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=2"
+  },
+  {
+   "label": "16 one turn",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=16"
+  },
+  {
+   "label": "64 one turn",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=64"
+  }
+ ]
+}

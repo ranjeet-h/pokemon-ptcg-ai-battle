@@ -1,0 +1,16 @@
+{
+ "id": "ranjeetharishchandre/ptcg-measured-bot-ladder",
+ "title": "PTCG measured bot ladder",
+ "code_file": "ptcg-bot-ladder.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": false,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "competition_sources": [
+  "the-pokemon-company-ptcg-ai-battle-challenge-playground"
+ ],
+ "dataset_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

@@ -1,0 +1,44 @@
+{
+ "versions": [
+  {
+   "name": "v0 random",
+   "spec": "random"
+  },
+  {
+   "name": "v1 rules",
+   "spec": "rules"
+  },
+  {
+   "name": "v2 heuristic",
+   "spec": "heuristic"
+  },
+  {
+   "name": "v3 search",
+   "spec": "search:prior=decks/ref.csv"
+  },
+  {
+   "name": "v4 tuned",
+   "spec": "heuristic:weights=models/weights.json"
+  },
+  {
+   "name": "v5 search+tuned",
+   "spec": "search:weights=models/weights.json,prior=decks/ref.csv"
+  },
+  {
+   "name": "v6 learned value",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,n_det=16"
+  },
+  {
+   "name": "v7 play to end",
+   "spec": "search:weights=models/weights.json,value_weights=models/value.json,prior=decks/ref.csv,horizon=game,n_det=16"
+  }
+ ],
+ "decks": [
+  "h4",
+  "h5",
+  "h7"
+ ],
+ "games": 600,
+ "seed": 101,
+ "against": "all"
+}

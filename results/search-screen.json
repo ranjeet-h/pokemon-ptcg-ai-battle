@@ -1,0 +1,254 @@
+[
+ {
+  "label": "hand value, 6 samples",
+  "a": "search:weights=models/weights.json",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 189,
+  "losses": 210,
+  "draws": 1,
+  "win_rate": 0.4738,
+  "ci95": [
+   0.4253,
+   0.5227
+  ],
+  "p_value": 0.29371811275179194,
+  "win_rate_going_first": 0.5475,
+  "win_rate_going_second": 0.4,
+  "mean_turns": 17.84,
+  "mean_prizes_taken": [
+   3.44,
+   3.9
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 200,
+   "3": 10
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   1.9598,
+   0.0037
+  ],
+  "slowest_decision": [
+   0.247,
+   0.003
+  ],
+  "search_a": {
+   "searched": 12275,
+   "failed": 0,
+   "changed": 2911
+  }
+ },
+ {
+  "label": "learned value, 6 samples",
+  "a": "search:weights=models/weights.json,value_weights=models/value.json",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 230,
+  "losses": 168,
+  "draws": 2,
+  "win_rate": 0.5775,
+  "ci95": [
+   0.5286,
+   0.6249
+  ],
+  "p_value": 0.0019352064264367124,
+  "win_rate_going_first": 0.635,
+  "win_rate_going_second": 0.52,
+  "mean_turns": 19.11,
+  "mean_prizes_taken": [
+   4.0,
+   3.6
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 163,
+   "3": 5
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   2.0328,
+   0.0036
+  ],
+  "slowest_decision": [
+   0.222,
+   0.003
+  ],
+  "search_a": {
+   "searched": 13005,
+   "failed": 0,
+   "changed": 3092
+  }
+ },
+ {
+  "label": "learned value, 16 samples",
+  "a": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 249,
+  "losses": 151,
+  "draws": 0,
+  "win_rate": 0.6225,
+  "ci95": [
+   0.574,
+   0.6686
+  ],
+  "p_value": 9.583665531806316e-07,
+  "win_rate_going_first": 0.66,
+  "win_rate_going_second": 0.585,
+  "mean_turns": 19.97,
+  "mean_prizes_taken": [
+   4.09,
+   3.42
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 144,
+   "3": 7
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   5.6607,
+   0.0036
+  ],
+  "slowest_decision": [
+   0.537,
+   0.003
+  ],
+  "search_a": {
+   "searched": 13330,
+   "failed": 0,
+   "changed": 3141
+  }
+ },
+ {
+  "label": "learned, 16, margin 0.1",
+  "a": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16,margin=0.1",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 235,
+  "losses": 160,
+  "draws": 5,
+  "win_rate": 0.5938,
+  "ci95": [
+   0.5449,
+   0.6408
+  ],
+  "p_value": 0.0001768345704016081,
+  "win_rate_going_first": 0.6675,
+  "win_rate_going_second": 0.52,
+  "mean_turns": 17.93,
+  "mean_prizes_taken": [
+   4.04,
+   3.44
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 142,
+   "3": 18
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   5.2059,
+   0.0035
+  ],
+  "slowest_decision": [
+   0.519,
+   0.003
+  ],
+  "search_a": {
+   "searched": 13291,
+   "failed": 0,
+   "changed": 760
+  }
+ },
+ {
+  "label": "learned, 16, margin 0",
+  "a": "search:weights=models/weights.json,value_weights=models/value.json,n_det=16,margin=0",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 227,
+  "losses": 172,
+  "draws": 1,
+  "win_rate": 0.5687,
+  "ci95": [
+   0.5198,
+   0.6164
+  ],
+  "p_value": 0.005959526470109133,
+  "win_rate_going_first": 0.63,
+  "win_rate_going_second": 0.5075,
+  "mean_turns": 20.97,
+  "mean_prizes_taken": [
+   3.86,
+   3.8
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 167,
+   "3": 5
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   5.8397,
+   0.0039
+  ],
+  "slowest_decision": [
+   0.656,
+   0.001
+  ],
+  "search_a": {
+   "searched": 13253,
+   "failed": 0,
+   "changed": 6411
+  }
+ },
+ {
+  "label": "play to the end, 16 samples",
+  "a": "search:weights=models/weights.json,horizon=game,n_det=16",
+  "b_name": "tuned heuristic",
+  "games": 400,
+  "wins": 298,
+  "losses": 102,
+  "draws": 0,
+  "win_rate": 0.745,
+  "ci95": [
+   0.7001,
+   0.7852
+  ],
+  "p_value": 1.125856462275334e-22,
+  "win_rate_going_first": 0.79,
+  "win_rate_going_second": 0.7,
+  "mean_turns": 17.66,
+  "mean_prizes_taken": [
+   4.7,
+   3.36
+  ],
+  "end_reasons_when_a_loses": {
+   "1": 87,
+   "3": 15
+  },
+  "errors_a": 0,
+  "errors_b": 0,
+  "error_kinds": {},
+  "seconds_per_game": [
+   26.7934,
+   0.0036
+  ],
+  "slowest_decision": [
+   2.099,
+   0.003
+  ],
+  "search_a": {
+   "searched": 13139,
+   "failed": 0,
+   "changed": 4423
+  }
+ }
+]

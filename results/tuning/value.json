@@ -1,0 +1,16 @@
+{
+ "games": 60000,
+ "train_positions": 781566,
+ "test_positions": 195635,
+ "base_rate": 0.5318,
+ "learned": {
+  "log_loss": 0.4829,
+  "accuracy": 0.7544
+ },
+ "hand_set": {
+  "log_loss": 0.5534,
+  "accuracy": 0.7288
+ },
+ "decks": "ref,e2_r1,e3_r1,e6_r1",
+ "pilot": "heuristic:weights=models/weights.json"
+}

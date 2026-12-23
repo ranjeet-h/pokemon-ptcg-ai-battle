@@ -1,0 +1,12 @@
+{
+ "bot": "search",
+ "kwargs": {
+  "weights": "models/weights.json",
+  "value_weights": "models/value.json",
+  "prior": "ref",
+  "horizon": "game",
+  "n_det": 32
+ },
+ "deck": "e6_r2",
+ "seed": 0
+}
